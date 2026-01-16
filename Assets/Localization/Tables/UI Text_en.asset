@@ -1,0 +1,155 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: UI Text_en
+  m_EditorClassIdentifier: 
+  m_LocaleId:
+    m_Code: en
+  m_SharedData: {fileID: 11400000, guid: 11036f848962b5a4aa8739904d341369, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 47592849408
+    m_Localized: Click here to continue
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1887067783168
+    m_Localized: Play
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1986418262016
+    m_Localized: Play
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2010996883456
+    m_Localized: Store
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2022942261248
+    m_Localized: Settings
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2228270219264
+    m_Localized: Exit
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2028612960256
+    m_Localized: Back
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2760930050048
+    m_Localized: Music
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2764801392640
+    m_Localized: Sfx
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2901145632768
+    m_Localized: Do you want to delete saved data?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3850975133696
+    m_Localized: Yes
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3880645640192
+    m_Localized: Fill stamina
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3977601171456
+    m_Localized: You dont have enought money
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4499217399808
+    m_Localized: +100 Coins (ad)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6934619045888
+    m_Localized: Delete progress
+    m_Metadata:
+      m_Items: []
+  - m_Id: 346025697034240
+    m_Localized: Active
+    m_Metadata:
+      m_Items: []
+  - m_Id: 346114591113216
+    m_Localized: Buy red bullet (0)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 346207293620224
+    m_Localized: Buy blue bullet (100)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 346370187804672
+    m_Localized: Buy green bullet (200)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 346554028343296
+    m_Localized: Bought (White Bullet)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 346584147640320
+    m_Localized: Bought (Red Bullet)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 346605681197056
+    m_Localized: Bought (Blue Bullet)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 346622689099776
+    m_Localized: Bought (Green Bullet)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 600301371473920
+    m_Localized: Resume
+    m_Metadata:
+      m_Items: []
+  - m_Id: 600310431170560
+    m_Localized: Main Menu
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2844029725261824
+    m_Localized: Sure to go to the main menu?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2849679771516928
+    m_Localized: Exit game?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2850854730285056
+    m_Localized: want to buy red bullet?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2850856957460480
+    m_Localized: want to buy blue bullet?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2850858291249152
+    m_Localized: want to buy green bullet?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4673747265077248
+    m_Localized: Change to buttons
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4673750914121728
+    m_Localized: Change to joystick
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4690136264687616
+    m_Localized: Want to see a ad for 100 coin?
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

@@ -1,0 +1,159 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: UI Text_es
+  m_EditorClassIdentifier: 
+  m_LocaleId:
+    m_Code: es
+  m_SharedData: {fileID: 11400000, guid: 11036f848962b5a4aa8739904d341369, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 47592849408
+    m_Localized: Toca para continuar
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1887067783168
+    m_Localized: Jugar
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1986418262016
+    m_Localized: Jugar
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2010996883456
+    m_Localized: Tienda
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2022942261248
+    m_Localized: Ajustes
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2228270219264
+    m_Localized: Salir
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2028612960256
+    m_Localized: Volver
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2760930050048
+    m_Localized: Musica
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2764801392640
+    m_Localized: Efectos
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3117643022336
+    m_Localized: Si
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3850975133696
+    m_Localized: Si
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3880645640192
+    m_Localized: Llenar stamina
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3977601171456
+    m_Localized: No hay dinero suficiente
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4499217399808
+    m_Localized: +100 Monedas (ad)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2901145632768
+    m_Localized: "\xBFDesea borrar datos guardados?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6934619045888
+    m_Localized: Borrar Progreso
+    m_Metadata:
+      m_Items: []
+  - m_Id: 346025697034240
+    m_Localized: Activo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 346114591113216
+    m_Localized: Comprar color de bala rojo (0)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 346207293620224
+    m_Localized: Comprar color de bala azul (100)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 346370187804672
+    m_Localized: Comprar color de bala verde (200)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 346554028343296
+    m_Localized: Adquirido (Bala Blanca)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 346584147640320
+    m_Localized: Adquirido (Bala Roja)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 346605681197056
+    m_Localized: Adquirido (Bala Azul)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 346622689099776
+    m_Localized: Adquirido (Bala Verde)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 600301371473920
+    m_Localized: Resumir
+    m_Metadata:
+      m_Items: []
+  - m_Id: 600310431170560
+    m_Localized: Menu Principal
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2844029725261824
+    m_Localized: "\xBFDesea volver al menu principal?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2849679771516928
+    m_Localized: "\xBFSalir del juego?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2850854730285056
+    m_Localized: "\xBFDesea comprar la bala roja?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2850856957460480
+    m_Localized: "\xBFDesea comprar la bala azul?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2850858291249152
+    m_Localized: "\xBFDesea comprar la bala verde?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4673747265077248
+    m_Localized: Cambiar a flechas
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4673750914121728
+    m_Localized: Cambiar a joystick
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4690136264687616
+    m_Localized: "\xBFQuieres ver un anuncio por 100 monedas?"
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

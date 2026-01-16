@@ -1,0 +1,156 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5b11a58205ec3474ca216360e9fa74a8, type: 3}
+  m_Name: UI Text Shared Data
+  m_EditorClassIdentifier: 
+  m_TableCollectionName: UI Text
+  m_TableCollectionNameGuidString: 11036f848962b5a4aa8739904d341369
+  m_Entries:
+  - m_Id: 47592849408
+    m_Key: Initial
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1986418262016
+    m_Key: Play
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2010996883456
+    m_Key: Store
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2022942261248
+    m_Key: Setting
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2028612960256
+    m_Key: Back
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2228270219264
+    m_Key: Exit
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2760930050048
+    m_Key: Music
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2764801392640
+    m_Key: Sfx
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2901145632768
+    m_Key: BorrarData
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3850975133696
+    m_Key: Yes
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3880645640192
+    m_Key: FillSta
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3977601171456
+    m_Key: NoMoney
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4499217399808
+    m_Key: AddMoney
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6934619045888
+    m_Key: DeleteProBt
+    m_Metadata:
+      m_Items: []
+  - m_Id: 346025697034240
+    m_Key: Activated
+    m_Metadata:
+      m_Items: []
+  - m_Id: 346114591113216
+    m_Key: BuyRed
+    m_Metadata:
+      m_Items: []
+  - m_Id: 346207293620224
+    m_Key: BuyBlue
+    m_Metadata:
+      m_Items: []
+  - m_Id: 346370187804672
+    m_Key: BuyGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 346554028343296
+    m_Key: HasWhite
+    m_Metadata:
+      m_Items: []
+  - m_Id: 346584147640320
+    m_Key: HasRed
+    m_Metadata:
+      m_Items: []
+  - m_Id: 346605681197056
+    m_Key: HasBlue
+    m_Metadata:
+      m_Items: []
+  - m_Id: 346622689099776
+    m_Key: HasGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 600301371473920
+    m_Key: Resume
+    m_Metadata:
+      m_Items: []
+  - m_Id: 600310431170560
+    m_Key: MainMenu
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2844029725261824
+    m_Key: Wanttoreturntomainmenu
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2849679771516928
+    m_Key: ExitGame
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2850854730285056
+    m_Key: surered
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2850856957460480
+    m_Key: sureblue
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2850858291249152
+    m_Key: suregreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4673747265077248
+    m_Key: changearrow
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4673750914121728
+    m_Key: changejoystick
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4690136264687616
+    m_Key: seeAd
+    m_Metadata:
+      m_Items: []
+  m_Metadata:
+    m_Items: []
+  m_KeyGenerator:
+    rid: 3485089677782548504
+  references:
+    version: 2
+    RefIds:
+    - rid: 3485089677782548504
+      type: {class: DistributedUIDGenerator, ns: UnityEngine.Localization.Tables, asm: Unity.Localization}
+      data:
+        m_CustomEpoch: 1701215209137
